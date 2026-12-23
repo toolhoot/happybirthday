@@ -1,0 +1,6 @@
+{
+  "name": "拾光礼赞 · 今日生日祝福",
+  "description": "沉浸式全屏交互粒子生日祝福剧场，支持形态变形蛋糕、专属姓名粒子题字、许愿吹蜡烛、庆生烟花、八音盒旋律与专属链接分享。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
